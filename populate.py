@@ -54,7 +54,7 @@ Any user-contributed information about this check should be added below this com
     with open(fp, "w") as f:
         f.write(md)
 
-    index.append(f"* [{check['title'].strip()}]({fp}) (`{slug}`)\n")
+    index.append(f"* [{check['title'].strip()}]({slug}) (`{check['id']}`)\n")
 
 index = "\n".join(sorted(index))
 
