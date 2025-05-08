@@ -43,6 +43,5 @@ https://typedrawers.com/discussion/2046/special-dash-things-softhyphen-horizonta
 
 <!---
 The above information is automatically generated from the checks registry.
-Any user-contributed information about this check should be added
-below this comment.
+Any user-contributed information about this check should be added below this comment.
 -->

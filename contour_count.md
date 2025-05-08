@@ -41,6 +41,5 @@ currently optimized for the typical construction of glyphs in static fonts.
 
 <!---
 The above information is automatically generated from the checks registry.
-Any user-contributed information about this check should be added
-below this comment.
+Any user-contributed information about this check should be added below this comment.
 -->

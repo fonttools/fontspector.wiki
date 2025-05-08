@@ -29,6 +29,5 @@ This check ensures that file sizes are reasonable.
 
 <!---
 The above information is automatically generated from the checks registry.
-Any user-contributed information about this check should be added
-below this comment.
+Any user-contributed information about this check should be added below this comment.
 -->

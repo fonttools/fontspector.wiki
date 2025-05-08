@@ -29,6 +29,5 @@ Ensure that no glyph lacks its corresponding upper or lower counterpart
 
 <!---
 The above information is automatically generated from the checks registry.
-Any user-contributed information about this check should be added
-below this comment.
+Any user-contributed information about this check should be added below this comment.
 -->

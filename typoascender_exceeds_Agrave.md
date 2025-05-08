@@ -38,6 +38,5 @@ the maximum height of the uppercase /Agrave in all styles of a type family.
 
 <!---
 The above information is automatically generated from the checks registry.
-Any user-contributed information about this check should be added
-below this comment.
+Any user-contributed information about this check should be added below this comment.
 -->

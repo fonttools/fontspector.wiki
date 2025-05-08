@@ -4,7 +4,8 @@ from pathlib import Path
 checks = json.load(open("checks.json"))
 index = []
 for check in checks.values():
-    fp = Path(check["id"]).with_suffix(".md")
+    slug = check["id"].replace("/", "__")
+    fp = Path(slug).with_suffix(".md")
     fp.parent.mkdir(parents=True, exist_ok=True)
     if check["proposal"]:
         if len(check["proposal"]) > 1:
@@ -46,15 +47,14 @@ for check in checks.values():
 
 <!---
 The above information is automatically generated from the checks registry.
-Any user-contributed information about this check should be added
-below this comment.
+Any user-contributed information about this check should be added below this comment.
 -->
 """
 
     with open(fp, "w") as f:
         f.write(md)
 
-    index.append(f"* [{check['title'].strip()}]({fp}) (`{check['id']}`)\n")
+    index.append(f"* [{check['title'].strip()}]({fp}) (`{slug}`)\n")
 
 index = "\n".join(sorted(index))
 

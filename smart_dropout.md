@@ -59,6 +59,5 @@ use gftools-fix-nonhinting (or just gftools-fix-font) to fix this issue.
 
 <!---
 The above information is automatically generated from the checks registry.
-Any user-contributed information about this check should be added
-below this comment.
+Any user-contributed information about this check should be added below this comment.
 -->

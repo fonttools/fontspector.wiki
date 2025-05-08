@@ -26,6 +26,5 @@ Some font editors store source data in their own SFNT tables, and these can some
 
 <!---
 The above information is automatically generated from the checks registry.
-Any user-contributed information about this check should be added
-below this comment.
+Any user-contributed information about this check should be added below this comment.
 -->

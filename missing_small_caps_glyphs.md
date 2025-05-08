@@ -27,6 +27,5 @@ Ensure small caps glyphs are available if a font declares smcp or c2sc OT featur
 
 <!---
 The above information is automatically generated from the checks registry.
-Any user-contributed information about this check should be added
-below this comment.
+Any user-contributed information about this check should be added below this comment.
 -->

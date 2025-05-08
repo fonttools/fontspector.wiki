@@ -45,6 +45,5 @@ More details available at https://github.com/fonttools/fontbakery/issues/2894
 
 <!---
 The above information is automatically generated from the checks registry.
-Any user-contributed information about this check should be added
-below this comment.
+Any user-contributed information about this check should be added below this comment.
 -->

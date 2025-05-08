@@ -36,6 +36,5 @@ Bit 3 = Force ppem to integer values for all internal scaler math;
 
 <!---
 The above information is automatically generated from the checks registry.
-Any user-contributed information about this check should be added
-below this comment.
+Any user-contributed information about this check should be added below this comment.
 -->

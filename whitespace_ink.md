@@ -32,6 +32,5 @@ empty, the result will be text layout that is not as expected.
 
 <!---
 The above information is automatically generated from the checks registry.
-Any user-contributed information about this check should be added
-below this comment.
+Any user-contributed information about this check should be added below this comment.
 -->

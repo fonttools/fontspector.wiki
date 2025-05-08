@@ -26,6 +26,5 @@ Duplicate glyph names prevent font installation on Mac OS X.
 
 <!---
 The above information is automatically generated from the checks registry.
-Any user-contributed information about this check should be added
-below this comment.
+Any user-contributed information about this check should be added below this comment.
 -->

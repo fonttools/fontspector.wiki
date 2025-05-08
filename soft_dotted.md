@@ -38,6 +38,5 @@ https://googlefonts.github.io/gf-guide/diacritics.html#soft-dotted-glyphs
 
 <!---
 The above information is automatically generated from the checks registry.
-Any user-contributed information about this check should be added
-below this comment.
+Any user-contributed information about this check should be added below this comment.
 -->

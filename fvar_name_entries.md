@@ -26,6 +26,5 @@ The purpose of this check is to make sure that all name entries referenced by va
 
 <!---
 The above information is automatically generated from the checks registry.
-Any user-contributed information about this check should be added
-below this comment.
+Any user-contributed information about this check should be added below this comment.
 -->

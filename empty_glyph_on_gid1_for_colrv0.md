@@ -34,6 +34,5 @@ See https://github.com/googlefonts/gftools/issues/609
 
 <!---
 The above information is automatically generated from the checks registry.
-Any user-contributed information about this check should be added
-below this comment.
+Any user-contributed information about this check should be added below this comment.
 -->
